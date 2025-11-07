@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สอน JavaScript</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <img src="../assets/logo.png" class="logo">
+  <h1>⚙️ สอน JavaScript</h1>
+</header>
+
+<div class="container">
+  <nav class="sidebar">
+    <ul>
+      <li><a href="html.html">🌐 HTML</a></li>
+      <li><a href="css.html">🎨 CSS</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h2>JavaScript คืออะไร?</h2>
+    <p>JavaScript (JS) คือภาษาที่ทำให้เว็บไซต์มีความโต้ตอบ เช่น การคลิกปุ่ม การเปลี่ยนข้อความ หรือการแจ้งเตือน</p>
+
+    <h3>ตัวอย่าง</h3>
+    <pre><code>&lt;button onclick="sayHello()"&gt;คลิกฉัน&lt;/button&gt;
+
+&lt;script&gt;
+function sayHello() {
+  alert("สวัสดีจาก JavaScript!");
+}
+&lt;/script&gt;</code></pre>
+
+    <h3>การใช้งาน</h3>
+    <p>เมื่อผู้ใช้กดปุ่ม จะเรียกฟังก์ชัน <code>sayHello()</code> แล้วแสดงข้อความเตือนขึ้นมา</p>
+
+    <div class="card">
+      <h3>⚡ Tip</h3>
+      <p>คุณสามารถเขียน JavaScript ไว้ในไฟล์แยกชื่อ <code>script.js</code> แล้วเชื่อมด้วยแท็ก:
+      <pre><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code></pre></p>
+    </div>
+  </main>
+</div>
+</body>
+</html>

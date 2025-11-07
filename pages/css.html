@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สอน CSS</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <img src="../assets/logo.png" class="logo">
+  <h1>🎨 สอน CSS เบื้องต้น</h1>
+</header>
+
+<div class="container">
+  <nav class="sidebar">
+    <ul>
+      <li><a href="html.html">🌐 HTML</a></li>
+      <li><a href="js.html">⚙️ JavaScript</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h2>CSS คืออะไร?</h2>
+    <p><strong>CSS (Cascading Style Sheets)</strong> คือภาษาที่ใช้ตกแต่งหน้าเว็บ เช่น สี ฟอนต์ และการจัดวาง</p>
+
+    <h3>ตัวอย่าง</h3>
+    <pre><code>h1 {
+  color: red;
+  text-align: center;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+}</code></pre>
+
+    <h3>วิธีเชื่อม CSS กับ HTML</h3>
+    <pre><code>&lt;link rel="stylesheet" href="style.css"&gt;</code></pre>
+
+    <div class="card">
+      <h3>🧠 เคล็ดลับ</h3>
+      <p>ใช้คลาส (class) และ id เพื่อเลือกตกแต่งเฉพาะจุด เช่น <code>.box { ... }</code> หรือ <code>#header { ... }</code></p>
+    </div>
+  </main>
+</div>
+</body>
+</html>

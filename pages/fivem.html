@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สอนเขียนสคริปต์ FiveM</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <img src="../assets/logo.png" class="logo">
+  <h1>🔥 สอนเขียนสคริปต์ FiveM</h1>
+</header>
+
+<div class="container">
+  <nav class="sidebar">
+    <ul>
+      <li><a href="tutorials.html">💻 สอนเขียน</a></li>
+      <li><a href="../index.html">🏠 หน้าหลัก</a></li>
+    </ul>
+  </nav>
+
+  <main class="content">
+    <h2>เริ่มต้นเขียนสคริปต์ FiveM</h2>
+    <p><strong>FiveM</strong> คือแพลตฟอร์มที่ให้เราสร้างเซิร์ฟเวอร์ GTA RP และสามารถเขียนสคริปต์เพิ่มระบบต่างๆ ได้ด้วยภาษา <strong>Lua</strong> หรือ <strong>JavaScript</strong></p>
+
+    <h3>ตัวอย่าง: แสดงข้อความตอนเข้ามาในเซิร์ฟเวอร์</h3>
+    <pre><code>-- client.lua
+AddEventHandler('playerSpawned', function()
+  TriggerEvent('chat:addMessage', {
+    color = {255, 0, 0},
+    args = {"Server", "ยินดีต้อนรับสู่เมืองของเรา!"}
+  })
+end)</code></pre>
+
+    <h3>โครงสร้างพื้นฐานของ Resource</h3>
+    <pre><code>my_script/
+├─ fxmanifest.lua
+├─ client.lua
+└─ server.lua</code></pre>
+
+    <h3>fxmanifest.lua</h3>
+    <pre><code>fx_version 'cerulean'
+game 'gta5'
+
+client_script 'client.lua'
+server_script 'server.lua'</code></pre>
+
+    <div class="card">
+      <h3>✅ การใช้งาน</h3>
+      <ol>
+        <li>นำโฟลเดอร์ script ของคุณไปใส่ใน `resources/`</li>
+        <li>เพิ่มคำสั่ง `ensure my_script` ในไฟล์ `server.cfg`</li>
+        <li>รีสตาร์ทเซิร์ฟเวอร์ แล้วเข้าเกมทดสอบ</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h3>💡 Tip</h3>
+      <p>อย่าลืมตรวจสอบ log ใน console หากโค้ดมีปัญหา หรือใช้ <code>print()</code> ช่วย debug ได้ง่ายขึ้น</p>
+    </div>
+  </main>
+</div>
+</body>
+</html>
